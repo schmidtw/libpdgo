@@ -5,7 +5,10 @@ SPDX-License-Identifier: Apache-2.0
 
 # libpdgo
 
-A Go client library for connecting to a [libparodus](https://github.com/xmidt-org/libparodus) adapter. It communicates over [nanomsg](https://nanomsg.org/) (mangos) using the [WRP](https://github.com/xmidt-org/wrp-go) message protocol and implements `wrp.Processor`, allowing it to be used directly in the [xmidt-agent](https://github.com/xmidt-org/xmidt-agent) message pipeline.
+A Go client library for connecting to [parodus](https://github.com/xmidt-org/parodus).
+It communicates over [nanomsg](https://nanomsg.org/) (mangos) using the
+[WRP](https://github.com/xmidt-org/wrp-go) message protocol and implements
+`wrp.Processor`, allowing it to be used with other WRP pipeline processors.
 
 ## Overview
 
